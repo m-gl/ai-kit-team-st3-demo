@@ -1,0 +1,19 @@
+{
+  "name": "st3",
+  "owner": { "name": "m-gl" },
+  "metadata": {
+    "description": "Rolex-ST3 team skills, agents and tools (PoC)."
+  },
+  "plugins": [
+    {
+      "name": "st3-general",
+      "source": "./plugins/st3-general",
+      "description": "Catch-all ST3 team plugin: processes and conventions (release process, ...)."
+    },
+    {
+      "name": "st3-performance",
+      "source": "./plugins/st3-performance",
+      "description": "Browser performance testing with the Playwright MCP server."
+    }
+  ]
+}

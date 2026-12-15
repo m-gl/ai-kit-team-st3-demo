@@ -1,0 +1,5 @@
+{
+  "name": "st3-performance",
+  "description": "Browser performance testing with the Playwright MCP server.",
+  "author": { "name": "m-gl" }
+}

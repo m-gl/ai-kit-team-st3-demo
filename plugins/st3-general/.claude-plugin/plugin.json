@@ -1,0 +1,5 @@
+{
+  "name": "st3-general",
+  "description": "Catch-all ST3 team plugin: processes and conventions (release process, ...).",
+  "author": { "name": "m-gl" }
+}
